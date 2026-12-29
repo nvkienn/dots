@@ -128,8 +128,8 @@ local t = {
 		"Applications/",
 		"music/",
 		"art/",
-		"coey/",
 		"school/",
+		"node_modules/",
 	},
 }
 
