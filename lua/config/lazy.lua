@@ -69,6 +69,7 @@ require("lazy").setup({
 						lua = { "stylua" },
 						java = { "google-java-format" },
 						html = { "htmlbeautifier" },
+						css = { "prettier" },
 					},
 					formatters = {
 						["google-java-format"] = {
@@ -151,6 +152,7 @@ require("lazy").setup({
 				ensure_installed = {
 					"jdtls",
 					"lua_ls",
+					"cssls",
 				},
 				automatic_enable = {
 					exclude = {
