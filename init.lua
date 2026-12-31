@@ -175,4 +175,8 @@ vim.lsp.config("lua_ls", {
 		},
 	},
 })
+vim.lsp.config("tsc", {
+	cmd = { "tsc", "--lsp", "--stdio" },
+	filetypes = { "typescript", "typescriptreact" },
+})
 -->
