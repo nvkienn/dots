@@ -98,7 +98,7 @@ vim.keymap.set("v", "<C-k>", "2k")
 vim.keymap.set("v", "<C-h>", "2h")
 vim.keymap.set("v", "<C-l>", "2l")
 vim.keymap.set("n", "<leader>e", vim.diagnostic.open_float)
-vim.keymap.set("n", "U", "<C-r")
+vim.keymap.set("n", "U", "<C-r>")
 -->
 
 -- Bootstrap 'lazy.nvim' by Folke
