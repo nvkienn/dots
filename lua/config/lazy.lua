@@ -35,7 +35,12 @@ require("lazy").setup({
 						[";"] = { escape = true },
 						["`"] = { escape = false, close = false },
 						["'"] = { escape = true, close = false },
-						["<"] = { escape = false, close = true, pair = "<>", enabled_filetypes = { "html" } },
+						["<"] = {
+							escape = false,
+							close = true,
+							pair = "<>",
+							enabled_filetypes = { "html", "typescriptreact" },
+						},
 					},
 					options = {
 						pair_spaces = true,
