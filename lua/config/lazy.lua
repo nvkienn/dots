@@ -70,7 +70,7 @@ require("lazy").setup({
 						java = { "google-java-format" },
 						html = { "prettier" },
 						css = { "prettier" },
-						tsx = { "prettier" },
+						typescriptreact = { "prettier" },
 					},
 					formatters = {
 						["google-java-format"] = {
